@@ -1,53 +1,45 @@
-/* styles.css */
+#sticky-add-btn{
+  position:fixed;
+  bottom:24px;
+  right:24px;
+  height:52px;
+  padding:0 18px;
+  border-radius:26px;
+  background:#4f46e5;
+  color:white;
+  border:none;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  z-index:999999;
+}
 
-#sticky-add-btn {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    background: #4f46e5;
-    color: white;
-    font-size: 32px;
-    border: none;
-    cursor: pointer;
-    z-index: 999999;
-  }
-  
-  .sticky-note {
-    position: fixed;
-    width: 220px;
-    min-height: 180px;
-    padding: 10px;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,.2);
-    resize: both;
-    overflow: auto;
-  }
-  
-  .sticky-header {
-    display: flex;
-    justify-content: space-between;
-    cursor: move;
-  }
-  
-  .sticky-content {
-    outline: none;
-    min-height: 120px;
-  }
-  
-  .color-picker {
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    border: none;
-    cursor: pointer;
-  }
-  
-  .delete-btn {
-    border: none;
-    background: transparent;
-    font-size: 18px;
-    cursor: pointer;
-  }
+#sticky-add-btn span{font-size:22px;}
+
+.sticky-note{
+  position:fixed;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,.2);
+  resize:both;
+  overflow:auto;
+}
+
+.sticky-header{
+  display:flex;
+  justify-content:space-between;
+  cursor:move;
+}
+
+.sticky-content{
+  min-height:120px;
+  outline:none;
+}
+
+/* dark mode */
+body.dark .sticky-note{
+  background:#1f2933 !important;
+  color:#f1f5f9;
+}
